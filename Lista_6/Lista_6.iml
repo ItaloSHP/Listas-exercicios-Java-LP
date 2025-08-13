@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/ex01" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex02" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex03" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex04" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex05" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex06" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex07" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex08" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex09" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex10" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex11" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex12" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex13" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex14" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex15" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex16" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex17" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex18" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex19" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex20" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex21" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex22" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex23" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex24" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex25" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex26" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex27" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex28" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex29" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex30" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex31" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex32" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex33" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex34" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex35" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex36" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex37" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex38" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex39" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex40" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex41" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex42" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex43" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex44" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex45" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex46" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex47" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex48" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex49" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex50" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex51" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex52" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex53" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex54" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex55" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex56" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex57" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex58" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex59" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex60" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex61" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex62" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex63" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex64" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ex65" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
